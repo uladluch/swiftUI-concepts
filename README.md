@@ -6,11 +6,11 @@ The designs use the free [iOS 27 UI Kit for Figma](https://www.figma.com/communi
 
 ## [Luch Dev](LuchDev)
 
-A personal finance app. A fabric wallet with satin cards, a prominent tab in its own color, a large inline title.
+A personal finance app. A leather wallet with satin cards you can take out and turn over, a budget printed as a receipt, and a payment sheet with its own keypad.
 
-[Code](LuchDev) · [Design in Figma](https://www.figma.com/design/FbblKvQcD2cNuhZmcBUp5z/Concepts?node-id=12-2897)
+[Code](LuchDev) · [Design in Figma](https://www.figma.com/design/FbblKvQcD2cNuhZmcBUp5z/Concepts?node-id=16-2882)
 
-<a href="LuchDev"><img src="LuchDev/light-and-dark.png" width="600" alt="Luch Dev in light and dark mode"></a>
+<a href="LuchDev"><img src="LuchDev/preview.png" width="900" alt="Luch Dev: home, new payment, budget, and home in dark mode"></a>
 
 ## Run a concept
 

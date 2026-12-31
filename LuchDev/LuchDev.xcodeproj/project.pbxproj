@@ -8,24 +8,30 @@
 
 /* Begin PBXBuildFile section */
 		1412156D9E9795A59A971477 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40C68568D702BA98688C1E47 /* HomeView.swift */; };
+		152D4873B67FBB6908C311E4 /* Leather.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77DB245B28C78F70B3F5B207 /* Leather.swift */; };
+		292B4D94B2C4883E6FF79427 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 612D12873D65985FD1B8AB57 /* ProfileView.swift */; };
 		2E5886BA7F57BE6581F0F9E4 /* WalletView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3226875FF410B8ED9FB164E2 /* WalletView.swift */; };
-		7AADDF449AF588D40A8CB090 /* OtherViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A962EDCED27B3DEF0CB267B /* OtherViews.swift */; };
+		464DE0410FF359BA4E15E3D8 /* BudgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCFB93E7CE505F26C2D2747B /* BudgetView.swift */; };
 		7B78E124EA0ED5347586A2C9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F99B15D645395FE037DEC69E /* Assets.xcassets */; };
-		8E300351B1C89D8B1EF2CB24 /* EntrySheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 531E981D9CADBF95D1873877 /* EntrySheet.swift */; };
+		8641FE04A4E715CFDAAFD3B9 /* Parts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ADFC76A0A4C6BC17195B4BA /* Parts.swift */; };
 		CD700A3DCD68D50E275BFAA1 /* Book.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1842689669C854975A9B4671 /* Book.swift */; };
+		DCF414DF99D9E879E22B6702 /* PaymentSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96FDFD3628B999C0A0DF7C08 /* PaymentSheet.swift */; };
 		E9A94745EA0E7B13DCC9F245 /* LuchDevApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EC2200EDB2649C1AFEFF47F /* LuchDevApp.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		0A962EDCED27B3DEF0CB267B /* OtherViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OtherViews.swift; sourceTree = "<group>"; };
 		1842689669C854975A9B4671 /* Book.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Book.swift; sourceTree = "<group>"; };
 		3226875FF410B8ED9FB164E2 /* WalletView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalletView.swift; sourceTree = "<group>"; };
 		40C68568D702BA98688C1E47 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		440FAD83195A914AF5A8A3B9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
-		531E981D9CADBF95D1873877 /* EntrySheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntrySheet.swift; sourceTree = "<group>"; };
+		5ADFC76A0A4C6BC17195B4BA /* Parts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Parts.swift; sourceTree = "<group>"; };
+		612D12873D65985FD1B8AB57 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		77DB245B28C78F70B3F5B207 /* Leather.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Leather.swift; sourceTree = "<group>"; };
 		7EC2200EDB2649C1AFEFF47F /* LuchDevApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LuchDevApp.swift; sourceTree = "<group>"; };
+		96FDFD3628B999C0A0DF7C08 /* PaymentSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymentSheet.swift; sourceTree = "<group>"; };
 		F95B2FE223720B5827A383C3 /* LuchDev.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LuchDev.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F99B15D645395FE037DEC69E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FCFB93E7CE505F26C2D2747B /* BudgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
@@ -50,11 +56,14 @@
 			children = (
 				F99B15D645395FE037DEC69E /* Assets.xcassets */,
 				1842689669C854975A9B4671 /* Book.swift */,
-				531E981D9CADBF95D1873877 /* EntrySheet.swift */,
+				FCFB93E7CE505F26C2D2747B /* BudgetView.swift */,
 				40C68568D702BA98688C1E47 /* HomeView.swift */,
 				440FAD83195A914AF5A8A3B9 /* Info.plist */,
+				77DB245B28C78F70B3F5B207 /* Leather.swift */,
 				7EC2200EDB2649C1AFEFF47F /* LuchDevApp.swift */,
-				0A962EDCED27B3DEF0CB267B /* OtherViews.swift */,
+				5ADFC76A0A4C6BC17195B4BA /* Parts.swift */,
+				96FDFD3628B999C0A0DF7C08 /* PaymentSheet.swift */,
+				612D12873D65985FD1B8AB57 /* ProfileView.swift */,
 				3226875FF410B8ED9FB164E2 /* WalletView.swift */,
 			);
 			path = LuchDev;
@@ -131,10 +140,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				CD700A3DCD68D50E275BFAA1 /* Book.swift in Sources */,
-				8E300351B1C89D8B1EF2CB24 /* EntrySheet.swift in Sources */,
+				464DE0410FF359BA4E15E3D8 /* BudgetView.swift in Sources */,
 				1412156D9E9795A59A971477 /* HomeView.swift in Sources */,
+				152D4873B67FBB6908C311E4 /* Leather.swift in Sources */,
 				E9A94745EA0E7B13DCC9F245 /* LuchDevApp.swift in Sources */,
-				7AADDF449AF588D40A8CB090 /* OtherViews.swift in Sources */,
+				8641FE04A4E715CFDAAFD3B9 /* Parts.swift in Sources */,
+				DCF414DF99D9E879E22B6702 /* PaymentSheet.swift in Sources */,
+				292B4D94B2C4883E6FF79427 /* ProfileView.swift in Sources */,
 				2E5886BA7F57BE6581F0F9E4 /* WalletView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
