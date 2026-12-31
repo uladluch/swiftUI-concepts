@@ -4,9 +4,13 @@ iOS app concepts, each designed in Figma and built in SwiftUI. Every concept is 
 
 The designs use the free [iOS 27 UI Kit for Figma](https://www.figma.com/community/file/922533165060687529). The navigation, tab bars and sheets are the system ones.
 
-| Concept | What is in it | Design |
-|---|---|---|
-| [**Luch Dev**](LuchDev)<br><a href="LuchDev"><img src="LuchDev/preview.png" width="360" alt="Luch Dev in light and dark mode"></a> | A personal finance app. A fabric wallet with satin cards, a prominent tab in its own color, a large inline title. | [Open in Figma](https://www.figma.com/design/FbblKvQcD2cNuhZmcBUp5z/Concepts?node-id=12-2897) |
+## [Luch Dev](LuchDev)
+
+A personal finance app. A fabric wallet with satin cards, a prominent tab in its own color, a large inline title.
+
+[Code](LuchDev) · [Design in Figma](https://www.figma.com/design/FbblKvQcD2cNuhZmcBUp5z/Concepts?node-id=12-2897)
+
+<a href="LuchDev"><img src="LuchDev/preview.png" width="600" alt="Luch Dev in light and dark mode"></a>
 
 ## Run a concept
 
