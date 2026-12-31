@@ -2,7 +2,7 @@
 
 A personal finance app: accounts, spending, goals and debts on one screen.
 
-<img src="preview.png" width="600" alt="The home screen in light and dark mode">
+<img src="light-and-dark.png" width="600" alt="The home screen in light and dark mode">
 
 [Open the design in Figma](https://www.figma.com/design/FbblKvQcD2cNuhZmcBUp5z/Concepts?node-id=12-2897)
 

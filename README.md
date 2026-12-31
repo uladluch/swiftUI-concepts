@@ -10,7 +10,7 @@ A personal finance app. A fabric wallet with satin cards, a prominent tab in its
 
 [Code](LuchDev) · [Design in Figma](https://www.figma.com/design/FbblKvQcD2cNuhZmcBUp5z/Concepts?node-id=12-2897)
 
-<a href="LuchDev"><img src="LuchDev/preview.png" width="600" alt="Luch Dev in light and dark mode"></a>
+<a href="LuchDev"><img src="LuchDev/light-and-dark.png" width="600" alt="Luch Dev in light and dark mode"></a>
 
 ## Run a concept
 
