@@ -1,6 +1,6 @@
-# Luch Dev
+# Finance Wallet
 
-A personal finance app: three cards, spending, a budget, goals and debts.
+A finance wallet app concept by [Luch Dev](https://luch.dev): three cards, spending, a budget, goals and debts.
 
 <img src="preview.png" width="900" alt="Home, new payment, budget, and home in dark mode">
 
