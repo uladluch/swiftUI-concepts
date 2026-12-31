@@ -22,4 +22,4 @@ sh run.sh LuchDev
 
 Each concept has its own folder with an Xcode project, a README and a preview. Concepts share no code, so you can copy one folder and leave the rest.
 
-Made by [Ulad Luch](https://luch.dev).
+Made by [Ulad Luch](https://luch.dev). The code is under the [MIT license](LICENSE).
